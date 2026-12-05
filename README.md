@@ -10,7 +10,7 @@ Rabixia is Group 23's Flutter UI demo for learning mathematics. It includes a le
 
 ## Run it
 
-Use Flutter 3.38.4 or a compatible Flutter version with Dart 3.10.3 or later. If you downloaded the ZIP, open the extracted `rabixia` folder. For GitHub, run `git clone https://github.com/GoBloxy/Rabixia.git` and open `Rabixia`.
+Use Flutter 3.38.4 or a compatible Flutter version with Dart 3.10.3 or later. If you downloaded the ZIP, open the extracted `rabixia` folder. For GitHub, run `git clone https://github.com/jouiria-00/Rabixia.git` and open `Rabixia`.
 
 ```sh
 flutter pub get
@@ -19,6 +19,10 @@ flutter run
 ```
 
 Choose your phone or emulator from the device list. If you want a quick desktop preview, run `flutter run -d chrome`. To build an Android APK, run `flutter build apk --debug`. The file is `build/app/outputs/flutter-apk/app-debug.apk`.
+
+## Download an APK from GitHub Actions
+
+The **Build Android APK** workflow checks and builds Rabixia on pushes to `main` and on pull requests. To build it on demand, open **Actions**, select **Build Android APK**, and click **Run workflow**. Open a successful run and download **Rabixia-debug-apk** from **Artifacts**. Extract `app-debug.apk` from the ZIP to install it on an Android device.
 
 ## Where the Dart files are
 
