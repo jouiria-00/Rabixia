@@ -68,4 +68,4 @@ flutter test
 
 For the report capture, run `flutter test --dart-define=CAPTURE_SCREENS=true`. It writes one app capture per catalog entry to `build/phase2-captures/`. Tests check the main onboarding, practice, account, purchase and scan journeys, and render the catalog at phone sizes.
 
-The separately submitted `Group23_Phase2.pdf` contains the ownership table and the Figma versus Flutter comparisons. For the GitHub workflow bonus, each member can create a feature branch, commit a change they can explain, push the branch, and open a pull request from their own account.
+The [Group 23 Phase 2 report](docs/Group23_Phase2.pdf) contains the ownership table and the Figma versus Flutter comparisons. For the GitHub workflow bonus, each member can create a feature branch, commit a change they can explain, push the branch, and open a pull request from their own account.
